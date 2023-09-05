@@ -3,7 +3,7 @@ Welcome to the amm wiki!
 ## jory
 kjhhgggghjjjkkj
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[/images/path/to/image.ext|ALT TEXT]]
 
 | col1 | col2 | col3 | 
 | ----- | ------ | ------ |
