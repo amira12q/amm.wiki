@@ -3,7 +3,9 @@ Welcome to the amm wiki!
 ## jory
 kjhhgggghjjjkkj
 
+[[/images/path/to/image.ext|ALT TEXT]]
+
 | col1 | col2 | col3 | 
 | ----- | ------ | ------ |
 | asmaa | sam   | amir  |
-[[/images/path/to/image.ext|ALT TEXT]]
+
